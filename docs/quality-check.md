@@ -8,14 +8,14 @@ The quality control process is quite straightforward and the software can be ins
 
 ### Starting from scratch
 
-First, if you don't have a local working Python environment, use conda (or micromamba in the example below) to get your virtual environment. Yoo cn skip this step if you already have a working Python environment.
+First, if you don't have a local working Python environment, use conda (or micromamba in the example below) to get your virtual environment. You can skip this step if you already have a working Python environment.
 ```bash
 "${SHELL}" <(curl -L micro.mamba.pm) # Say yes to all
 source ~/.bashrc
 micromamba create -n cordex python=3
 micromamba activate cordex
 ```
-You should see `(cordex)` in your prompt, and you are now in an isolated working environment with python3 installed.
+You should see `(cordex)` in your prompt, and you are now in an isolated working environment with Python 3 installed.
 You can return to it any other time just by issuing: `micromamba activate cordex`.
 
 ### Installing the required tools

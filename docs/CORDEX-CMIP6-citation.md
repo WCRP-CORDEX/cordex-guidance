@@ -17,7 +17,7 @@ The access is not instantaneous, as the reviewer access is moderated to make sur
 Once Reviewer Access is granted, the reviewer can fill out some of the fields.
 One important piece of information to fill out is the author information in the _Responsible Parties_ tab.
 Here, a primary author needs to be defined for each entry along with as many other contacts as necessary.
-The citation service is mainly a mean to **give credit to all authors** of a simulation, so be exhaustive in recognizing all contributors.
+The citation service is mainly a means to **give credit to all authors** of a simulation, so be exhaustive in recognizing all contributors.
 
 Affiliation information when showing an author (_Parties_ view) is automatically retrieved from their ORCID.
 Please, advise all authors to have their **ORCID record updated**, so the information shown is accurate.
@@ -75,7 +75,7 @@ For additional information, see [here](https://link-corresponding-to-the-registe
 
 This record was created via the CEDA Citation Service, maintained and hosted on the CEDA JASMIN Infrastructure.
 ```
-This abstract should be descriptive while staying relatively short. You can put any links (using markdown syntax) to external sources of information when they don't have a DOI. For sources with a DOI, using references should be preferred.
+This abstract should be descriptive while staying relatively short. You can put any links (using markdown syntax) to external sources of information when they don't have a DOI. For sources with a DOI, using references (see below) should be preferred.
 
 ## References
 
@@ -83,7 +83,8 @@ The References tab is intended for key publications further describing your mode
 References can be updated after the DOI has been minted, so there is no need to create a new version of the citation entry to include a new reference.
 We recommend adding all references cited in the abstract (see template above for example). 
 
-In the Record edititing page of the service, you can enable "Replicate Citation Records" to apply the modifications to multiple entries. However, only the Contacts, Institutions, Funding sources and References will be replicated. The abstract needs to be manually replicated for each record.
+In the Record editing page of the service, you can enable "Replicate Citation Records" to apply the modifications to multiple entries.
+However, only the Contacts, Institutions, Funding sources and References will be replicated. The abstract needs to be manually replicated for each record.
 
 ## Resources
 

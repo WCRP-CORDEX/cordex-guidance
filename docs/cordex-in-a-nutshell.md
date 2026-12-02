@@ -9,7 +9,7 @@ some_url: https://wcrp-cordex.github.io/cordex-guidance/
 ---
 # CORDEX in a nutshell
 
-!!! danger "This page in under construction"
+!!! danger "This page is under construction"
 
 This page introduces the main steps and resources for institutions planning to contribute simulations to CORDEX.
 
@@ -85,11 +85,11 @@ Data requests depend on the experiment; see the [CORDEX-CMIP6 Data Request](http
 CORDEX data must follow common formatting and metadata rules so datasets from different institutions, models, and domains can be used together.
 These rules build on standards such as the [CF Conventions](https://cfconventions.org/) and are described in the relevant archive specifications.
 Those include a _Data Reference Syntax_ (DRS), which defines how datasets (files) are organized and named, and _Controlled Vocabularies_ (CVs), which provide approved identifiers for items such as institutions, models, and experiments.
-In many cases, modellers wanting to share data under a CORDEX projet must first _register_ the identifiers of their insitution and model in the appropriate repository.
+In many cases, modellers wanting to share data under a CORDEX project must first _register_ the identifiers of their institution and model in the appropriate repository.
 
 ESGF uses this metadata to index datasets and help users find available data. 
 Preparing climate model output to meet a project's variable, metadata, and file-format requirements is commonly called _CMORization_ because it is often done with the [`cmor` tool](https://cmor.llnl.gov/).
-Publishing through ESGF requires datasets to use the standards explained above, which is tested with a metadata compliance checker prior to publication, more on that below.
+Publishing through ESGF requires datasets to use the standards explained above, which are tested with a metadata compliance checker prior to publication, as explained below.
 
 !!! info "Useful links"
     For CORDEX-CMIP6: [Archive specifications](https://wcrp-cordex.github.io/archive-specifications/CORDEX-CMIP6_archiving_specifications_DD/) - [Controlled vocabularies](https://github.com/WCRP-CORDEX/cordex-cmip6-cv) - [CMOR Tables in JSON format](https://github.com/WCRP-CORDEX/cordex-cmip6-cmor-tables) - [An interactive view of the registered vocabularies](https://esgvoc.ipsl.fr/?projects=cordex-cmip6)
@@ -144,4 +144,4 @@ For example, the following tools support preparation and validation of CORDEX da
 
 #### Uploading
 Uploading CORDEX-CMIP6 data to the ESGF follows the same steps as for CMIP7, and is described [on this page](https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Guidance_for_ESGF/).
-The only difference in the process is specifying `CORDEX-CMIP6` as the project name instead of `CMIP7` were applicable.
+The only difference in the process is specifying `CORDEX-CMIP6` as the project name instead of `CMIP7` where applicable.
